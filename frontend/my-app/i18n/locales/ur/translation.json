@@ -1,0 +1,37 @@
+{
+  "tasks": {
+    "myTasks": "میرے کام",
+    "manageTasks": "اپنے کاموں کا نظم کریں اور پیداواریت بڑھائیں",
+    "addTask": "کام شامل کریں",
+    "addNewTask": "نیا کام شامل کریں",
+    "yourTasks": "آپ کے کام"
+  },
+  "stats": {
+    "weeklyOverview": "ہفتہ وار کام کا جائزہ",
+    "pointsOverview": "کمائے ہوئے اعداد",
+    "productivityStats": "پیداواریت کے اعداد و شمار"
+  },
+  "charts": {
+    "productivityTitle": "ہفتہ وار پیداواریت",
+    "pointsTitle": "وقت کے ساتھ کمائے ہوئے اعداد"
+  },
+  "error": {
+    "oops": "افوہ!"
+  },
+  "dashboard": {
+    "welcome": "خوش آمدید، {{name}}!",
+    "makeToday": "آج کو بھی پیداواری بنائیں",
+    "dailyInspiration": "روزانہ کی متاثرہ",
+    "points": "اعداد",
+    "streak": "سلسلہ",
+    "badges": "علامتیں",
+    "todayProgress": "آج کی پیشرفت",
+    "viewTasks": "کام دیکھیں",
+    "seeAllTasks": "اپنے تمام کام دیکھیں",
+    "addNewTask": "نیا کام شامل کریں",
+    "createNewTask": "ایک نیا کام تخلیق کریں"
+  },
+  "common": {
+    "logout": "لاگ آوٹ"
+  }
+}

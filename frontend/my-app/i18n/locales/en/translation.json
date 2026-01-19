@@ -1,0 +1,37 @@
+{
+  "tasks": {
+    "myTasks": "My Tasks",
+    "manageTasks": "Manage your tasks and boost productivity",
+    "addTask": "Add Task",
+    "addNewTask": "Add New Task",
+    "yourTasks": "Your Tasks"
+  },
+  "stats": {
+    "weeklyOverview": "Weekly Task Overview",
+    "pointsOverview": "Points Earned",
+    "productivityStats": "Productivity Stats"
+  },
+  "charts": {
+    "productivityTitle": "Weekly Productivity",
+    "pointsTitle": "Points Earned Over Time"
+  },
+  "error": {
+    "oops": "Oops!"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}!",
+    "makeToday": "Let's make today productive",
+    "dailyInspiration": "Daily Inspiration",
+    "points": "Points",
+    "streak": "Streak",
+    "badges": "Badges",
+    "todayProgress": "Today's Progress",
+    "viewTasks": "View Tasks",
+    "seeAllTasks": "See all your tasks",
+    "addNewTask": "Add New Task",
+    "createNewTask": "Create a new task"
+  },
+  "common": {
+    "logout": "Logout"
+  }
+}

@@ -1,0 +1,22 @@
+spec:
+  containers:
+    - name: api
+      image: python:3.11
+      setup:
+        - pip install -r requirements.txt
+        - pip install "uvicorn[standard]"
+      command:
+        - uvicorn
+        - main:app
+        - --host
+        - '0.0.0.0'
+        - --port
+        - $PORT
+  resources:
+    cpu: 1
+    memory: 1Gi
+  env:
+    - name: PORT
+      value: "8000"
+    - name: DATABASE_URL
+      value: "sqlite:///./todo_app.db"
